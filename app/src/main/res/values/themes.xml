@@ -1,4 +1,4 @@
-<resources>
+<resources xmlns:tools=xmlns:tools="http://schemas.android.com/tools">
     <style name="Theme.IosUiLauncher" parent="Theme.Material3.Dark.NoActionBar">
         <item name="android:windowBackground">@color/ios_system_background</item>
         <item name="android:colorBackground">@color/ios_system_background</item>
